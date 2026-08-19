@@ -1,0 +1,26 @@
+{
+  "name": "Hugo Blog",
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
+  "features": {
+    "ghcr.io/devcontainers/features/hugo:1": {}
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "budparr.language-hugo"
+      ],
+      "settings": {
+        "files.trimTrailingWhitespace": true
+      }
+    }
+  },
+  "forwardPorts": [1313],
+  "portsAttributes": {
+    "1313": {
+      "label": "Hugo server",
+      "onAutoForward": "openBrowser"
+    }
+  },
+  "postCreateCommand": "hugo --quiet",
+  "postStartCommand": "hugo server --bind 0.0.0.0 --baseURL http://localhost:1313/"
+}
