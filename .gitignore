@@ -1,0 +1,30 @@
+# Hugo
+/public/
+/resources/
+hugo.exe
+
+# Generated files
+*.swp
+*.swo
+*~
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+*.swc
+*.swa
+
+# Dependencies
+node_modules/
+
+# Environment files
+.env
+.env.local
+
+# OS-specific
+Thumbs.db
+
+# Build artifacts
+dist/
+build/
